@@ -1,8 +1,8 @@
-# Twitter API Documentaion
+## Twitter API Documentaion
 
-## Old Usage
+### Old Usage
 * Utilized Timeline package
-##Current Usage
+### Current Usage
 * Timeline package
-## Future Usage
+### Future Usage
 * Direct Twitter API
