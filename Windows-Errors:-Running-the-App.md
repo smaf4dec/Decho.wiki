@@ -1,4 +1,5 @@
 ## 1.0 Error: after running 'yarn' & then 'yarn start'
+```
 $ yarn start
 yarn run v1.22.4
 $ NODE_PATH=src react-scripts start
@@ -6,5 +7,24 @@ $ NODE_PATH=src react-scripts start
 operable program or batch file.
 error Command failed with exit code 1.
 info Visit https://yarnpkg.com/en/docs/cli/run for documentation about this command.
+```
 
 ### 1.0 Solution:
+I had to change a few lines in package.json from:<br>
+```
+"scripts": {
+    "start": "NODE_PATH=src react-scripts start",
+    "build": "NODE_PATH=src react-scripts build",
+    "test": "NODE_PATH=src react-scripts test",
+    "eject": "react-scripts eject"
+}
+```
+to:<br>
+```
+"scripts": {
+    "start": "react-scripts start NODE_PATH=src",
+    "build": "react-scripts build NODE_PATH=src",
+    "test": "react-scripts test NODE_PATH=src",
+    "eject": "react-scripts eject"
+}
+```
