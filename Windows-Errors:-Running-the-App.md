@@ -1,5 +1,6 @@
 ## Error 1: NODE_PATH=src Issue
-### Problem: After running 'yarn' & then 'yarn start' I get the following
+### Problem
+After initially cloning the repo and then running 'yarn' followed by 'yarn start,' I get the following error message
 ```
 $ yarn start
 yarn run v1.22.4
