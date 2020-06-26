@@ -1,4 +1,5 @@
-## 1.0 Error: after running 'yarn' & then 'yarn start'
+## Error 1: NODE_PATH=src Issue
+### Problem: After running 'yarn' & then 'yarn start' I get the following
 ```
 $ yarn start
 yarn run v1.22.4
@@ -9,7 +10,7 @@ error Command failed with exit code 1.
 info Visit https://yarnpkg.com/en/docs/cli/run for documentation about this command.
 ```
 
-### 1.0 Solution:
+### Solution:
 I had to change a few lines in package.json from:<br>
 ```
 "scripts": {
