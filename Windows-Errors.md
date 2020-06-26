@@ -1,4 +1,4 @@
-## Error 1: NODE_PATH=src Issue
+## Running the App: NODE_PATH=src Issue
 ### Problem
 After initially cloning the repo and then running 'yarn' followed by 'yarn start,' I get the following error message
 ```
