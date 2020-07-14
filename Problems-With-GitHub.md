@@ -1,0 +1,1 @@
+1. Sometimes when you rename files, GitHub does not recognize them. So a quick fix is to copy the contents of those file into some other directory locally, then delete the original folder. Commit those changes, then replace the contents with the proper names of the folders and commit.
