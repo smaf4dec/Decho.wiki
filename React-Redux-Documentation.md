@@ -1,0 +1,1 @@
+1. Make sure to install Redux DevTools Extension to help with debugging redux
